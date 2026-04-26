@@ -1,6 +1,6 @@
 ---
 name: deploy
-description: "풀스택 웹앱 배포 스킬. Dockerfile, Docker Compose, GitHub Actions CI/CD, 환경변수 관리, 배포 체크리스트 생성. devops 에이전트가 사용."
+description: "Docker/CI/CD 배포 가이드. devops 에이전트용."
 ---
 
 # Deploy Skill — 배포 파이프라인

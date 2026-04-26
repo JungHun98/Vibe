@@ -6,7 +6,13 @@
       "Bash(npx tsc:*)",
       "Bash(ls:*)",
       "Bash(node -e \"const p=require\\('./package.json'\\); console.log\\(JSON.stringify\\({deps: p.dependencies, devDeps: p.devDependencies}, null, 2\\)\\)\")",
-      "Bash(chmod +x:*)"
+      "Bash(chmod +x:*)",
+      "Bash(npm ls:*)",
+      "Bash(npm run:*)",
+      "Bash(mv /Users/cj/Desktop/harness/.claude/agents/designer.md /Users/cj/Desktop/harness/_workspace/_inactive/agents/designer.md)",
+      "Bash(mv /Users/cj/Desktop/harness/.claude/agents/qa-inspector.md /Users/cj/Desktop/harness/_workspace/_inactive/agents/qa-inspector.md)",
+      "Bash(mv /Users/cj/Desktop/harness/.claude/skills/design/SKILL.md /Users/cj/Desktop/harness/_workspace/_inactive/skills/design/SKILL.md)",
+      "Bash(mv /Users/cj/Desktop/harness/.claude/skills/qa/SKILL.md /Users/cj/Desktop/harness/_workspace/_inactive/skills/qa/SKILL.md)"
     ]
   }
 }

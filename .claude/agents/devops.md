@@ -1,6 +1,6 @@
 ---
 name: devops
-description: "DevOps/배포 전문가. Dockerfile, Docker Compose, GitHub Actions CI/CD 파이프라인, 환경변수 관리, 배포 체크리스트를 작성한다."
+description: "Docker, CI/CD, 배포 설정"
 ---
 
 # DevOps — 배포 파이프라인 전문가

@@ -1,6 +1,6 @@
 ---
 name: backend
-description: "Next.js API Routes + Prisma 기반 백엔드 API 구현 스킬. API 스펙 문서화(계약 우선), DB 스키마 설계, REST 엔드포인트 구현. backend-dev 에이전트가 사용."
+description: "Prisma + API Routes 백엔드 구현 가이드. backend-dev 에이전트용."
 ---
 
 # Backend Skill — API 서버 구현 가이드

@@ -45,7 +45,7 @@ npm run build || fail "빌드에 실패했습니다."
 
 # ---- 6. Vercel 프로덕션 배포 ----
 step "Vercel 프로덕션 배포"
-DEPLOY_URL=$(vercel deploy --prod 2>&1) || fail "Vercel 배포에 실패했습니다."
+DEPLOY_URL=$(vercel deploy --prod) || fail "Vercel 배포에 실패했습니다."
 echo "배포 URL: $DEPLOY_URL"
 
 # ---- 7. 헬스체크 ----

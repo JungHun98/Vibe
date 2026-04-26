@@ -1,6 +1,6 @@
 ---
 name: backend-dev
-description: "백엔드 API 개발자. Next.js API Routes + Prisma 기반 API 서버, DB 스키마, 비즈니스 로직을 설계하고 구현한다."
+description: "Next.js API Routes + Prisma 백엔드 구현"
 ---
 
 # Backend Developer — API 서버 전문가

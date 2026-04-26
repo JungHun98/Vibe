@@ -1,6 +1,6 @@
 ---
 name: frontend-dev
-description: "React/Next.js 14 App Router 프론트엔드 개발자. UI 컴포넌트, 페이지, 커스텀 훅을 TypeScript로 구현한다."
+description: "Next.js 14 프론트엔드 구현"
 ---
 
 # Frontend Developer — React/Next.js 전문가

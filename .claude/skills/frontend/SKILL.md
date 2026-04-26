@@ -1,6 +1,6 @@
 ---
 name: frontend
-description: "Next.js 14 App Router + React + TypeScript + Tailwind CSS 프론트엔드 구현 스킬. 컴포넌트, 페이지, 커스텀 훅 작성 방법과 경계면 버그 방지 원칙을 포함한다. frontend-dev 에이전트가 사용."
+description: "Next.js 14 프론트엔드 구현 가이드. frontend-dev 에이전트용."
 ---
 
 # Frontend Skill — Next.js 14 구현 가이드
